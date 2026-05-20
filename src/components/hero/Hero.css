@@ -1,0 +1,19 @@
+.hero-content {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    
+    
+    /* border: 2px red solid; */
+}
+
+.text-container {
+    margin: 20px;
+    width: 100%;
+    height: 100%;
+}
+.text-container > .header {
+    height: 100%;
+}
+

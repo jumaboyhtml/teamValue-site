@@ -1,0 +1,37 @@
+.navContainer {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    /* background: transparent; */
+    height: 80px;
+}
+.navBar.active {
+    color: #15435A;
+}
+
+.navBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 25px;
+    color: white;
+    
+
+}
+.navLogo {
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.navMenu {
+    position: relative;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    list-style: none;
+    cursor: pointer;
+}

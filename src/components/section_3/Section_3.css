@@ -1,0 +1,144 @@
+:root {
+    --primary-color-one: #15435a;
+    --secondary-color-one: #629AB5; 
+}
+
+
+.section3-container {
+    
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    /* border: 2px solid red; */
+}
+.section3-content {
+    gap: 20px;
+    height: 100%;
+    margin: 20px;
+
+}
+.content-header {
+    text-align: center;
+}
+.content-header > h1 {
+    color: var(--primary-color-one);
+    
+    font-size: 42px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 0;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 12px;;
+}
+.content-header > h1::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: var(--primary-color-one);
+    border-radius: 2px;
+}
+.infographic-content {
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.infographic-content > img {
+    width: 50%;
+    height: 50%;
+    object-fit: contain;
+}
+
+.infographic-text {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+}
+.imagesrow1 {
+    position: absolute;
+    display: flex;
+    flex-flow: column;
+    left: 0;
+    margin: 150px;
+    gap: 100px;
+    object-fit: contain;
+}
+.imagesrow1 > img{
+    width: 120%;
+    height: 120%;
+    z-index: -2;
+}
+
+.imagesrow2 {
+    position: absolute;
+    display: flex;
+    flex-flow: column;
+    right: 0;
+    margin: 150px;
+    gap: 100px;
+    object-fit: contain;
+    z-index: -2;
+}
+.imagesrow2 > img{
+    width: 120%;
+    height: 120%;
+}
+
+@keyframes appear {
+    from {
+        
+        scale: 0.1;
+        /* transform: translateX(-100px); */
+    }
+    to {
+        
+        scale: 1;
+        /* transform: translateX(0); */
+    }
+}
+.imagesrow1, .imagesrow2 > img {
+    animation: appear linear forwards;
+    animation-timeline: view();
+    /* animation-play-state: paused; */
+    animation-range: entry 0%;
+}
+
+
+
+
+
+
+.leftext {
+    width: 20%;
+}
+
+.leftext >  h1 {
+    color: var(--primary-color-one);
+}
+
+.leftext >  p {
+    color: var(--secondary-color-one);
+}
+
+.rightext {
+    width: 20%;
+    text-align: right;
+}
+
+.rightext >  h1 {
+    color: var(--primary-color-one);
+}
+
+.rightext >  p {
+    color: var(--secondary-color-one);
+}
+
+
