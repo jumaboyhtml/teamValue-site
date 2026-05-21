@@ -4,7 +4,7 @@ import image2 from '../../assets/3 блок/putin.png'
 import image3 from '../../assets/3 блок/google.png'
 
 export default function Section_2() {
-     const gridItems = [
+    const gridItems = [
     { src: image1, title: 'АЛЬФА БАНК' },
     { src: image2, title: 'КОМАНДА ПРЕЗИДЕНТА'},
     { src: image3, title: 'GOOGLE'},

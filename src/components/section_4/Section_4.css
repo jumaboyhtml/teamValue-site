@@ -6,29 +6,46 @@
     margin: 0;
     padding: 0;
 }
-
-.section-container {
+.staff-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.staff-content {
     margin: 0;
     padding: 0;
-    width: 100%;
+    
     height: 100%;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    
+    grid-template-columns:repeat(6, 1fr);  
+    /* margin: 0 20px; */
+
     /* border: 2px solid red; */
 }
-.section-content{
-    display: flex;
-    
+.person-card {
+    width: 250px;
+    height: 250px;
+    background: var(--card-bg);
+    border-radius: var(--border-radius-card);
+    padding: 24px 16px 20px 16px;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: default;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid rgba(98, 154, 181, 0.15);
 }
-.header-container > h1 {
-    color: var(--secondary-color-one);
-    
+.card-image-wrapper > img {
+    width: 100%;
+    height: 100%;
 }
-.kapibara {
-    display: flex;
-    justify-content: center;
+.literature-container {
+    padding: 0 20px;
 }
-img.kapibara {
-    width: 50%;
-    height: 50%;
-    
-    
+.soft-container {
+    padding: 0 20px;
 }
+
